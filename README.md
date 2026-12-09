@@ -26,33 +26,6 @@ The analytical framework includes:
 - Genotype quality control and genetic ancestry assessment.
 - Evaluation of polygenic susceptibility to higher body mass index (BMI).
 
-## Analytical Framework
-
-```mermaid
-flowchart TD
-    A[IMAGEN longitudinal cohort] --> B[Eating behaviour assessment]
-    A --> C[Longitudinal psychopathology]
-    A --> D[Structural MRI]
-    A --> E[Genotype data]
-
-    B --> F[K-means clustering]
-    F --> G[Eating behaviour profiles]
-
-    G --> H[Disordered eating symptoms]
-    C --> I[Latent growth curve modelling]
-    D --> J[Longitudinal MRI processing]
-    J --> K[Cortical morphology analysis]
-
-    E --> L[Genotype quality control]
-    L --> M[BMI polygenic score]
-
-    H --> N[Characterisation of eating behaviour profiles]
-    I --> N
-    K --> N
-    M --> N
-    G --> N
-```
-
 ## Repository Contents
 
 ### 1. Participant Characteristics and Eating Behaviour Profiles
